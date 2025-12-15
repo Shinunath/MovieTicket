@@ -5,14 +5,14 @@ function SearchModal({ isOpen, onClose }) {
 
     const [search, setSearch] = useState("");
 
-    // ✅ USE THIS DATA
 
 
 
-    // ✅ DO NOT RENDER IF CLOSED
+
+    
     if (!isOpen) return null;
 
-    // ✅ Search logic
+ 
     const filteredItems =
         search === ""
             ? movies
@@ -25,12 +25,12 @@ function SearchModal({ isOpen, onClose }) {
             className="fixed inset-0 bg-black/50 z-50 flex justify-center pt-16"
             onClick={onClose}
         >
-            {/* Modal Box */}
+         
             <div
                 className="bg-white w-full max-w-5xl rounded-2xl p-6"
                 onClick={(e) => e.stopPropagation()}
             >
-                {/* Search Input */}
+             
                 <input
                     type="text"
                     placeholder="Search movies..."
@@ -43,7 +43,7 @@ function SearchModal({ isOpen, onClose }) {
                     Trending in Ujjain
                 </h3>
 
-                {/* Movie List */}
+             
                 <div className="flex gap-8 flex-wrap">
 
                     {filteredItems.map((item) => (

@@ -8,17 +8,17 @@ function ModalMovie({ show, movie, close }) {
 
             <div className="bg-white w-[90%] h-[750px] md:w-[950px] rounded-xl shadow-2xl p-7">
 
-                {/* TOP SECTION */}
+                
                 <div className="flex flex-col md:flex-row gap-8">
 
-                    {/* LEFT IMAGE */}
+                  
                     <img
                         src={movie.poster}
                         alt={movie.title}
                         className="w-[200px] h-[300px] object-cover rounded-xl"
                     />
 
-                    {/* RIGHT INFO */}
+                   
                     <div>
                         <h1 className="text-3xl font-bold">{movie.title}</h1>
 
@@ -32,14 +32,14 @@ function ModalMovie({ show, movie, close }) {
                             View details
                         </button>
 
-                        {/* Warning Box */}
+                       
                         <div className="mt-6 p-4 bg-yellow-100 rounded-lg">
                             <p className="font-semibold text-yellow-700">{movie.description}</p>
                         </div>
                     </div>
                 </div>
 
-                {/* DATE SELECTOR */}
+            
                 <div className="flex gap-5 mt-8 overflow-x-auto pb-3">
                     {movie.dates.map((d, i) => (
                         <div
@@ -53,7 +53,7 @@ function ModalMovie({ show, movie, close }) {
                     ))}
                 </div>
 
-                {/* FILTER BUTTONS */}
+                
                 <div className="flex flex-wrap gap-4 mt-5">
                     {movie.filters.map((f, i) => (
                         <button
@@ -65,7 +65,7 @@ function ModalMovie({ show, movie, close }) {
                     ))}
                 </div>
 
-                {/* STATUS COLORS */}
+               
                 <div className="flex items-center gap-6 mt-6 text-sm">
                     <span className="flex items-center gap-2">
                         <span className="w-4 h-4 bg-green-500 rounded-full"></span>
@@ -81,7 +81,7 @@ function ModalMovie({ show, movie, close }) {
                     </span>
                 </div>
 
-                {/* THEATRE LIST */}
+             
                 <div className="mt-10">
                     {movie.theatres.map((t, index) => (
                         <div key={index} className="mb-10">
@@ -95,7 +95,7 @@ function ModalMovie({ show, movie, close }) {
                                 {t.distance} | {t.type}
                             </p>
 
-                            {/* Show Timings */}
+                            
                             <div className="flex gap-5 mt-4 flex-wrap">
                                 {t.shows.map((s, i) => (
                                     <div
@@ -113,8 +113,6 @@ function ModalMovie({ show, movie, close }) {
                         </div>
                     ))}
                 </div>
-
-                {/* CLOSE BUTTON */}
 
             </div>
         </div>

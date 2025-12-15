@@ -36,7 +36,7 @@ function Navbar() {
             return;
         }
 
-        // for Home, Orders etc.
+       
         setShowMovieModal(false);
         setShowTheatreModal(false);
     };
@@ -46,12 +46,12 @@ function Navbar() {
 
             <div className="flex items-center justify-between h-[80px] px-6">
 
-                {/* Logo */}
+                
                 <NavLink to="/" className="w-32 p-3 cursor-pointer">
                     <img src="logo.jpeg" alt="logo" className="w-full" />
                 </NavLink>
 
-                {/* Desktop Menu */}
+             
                 <nav className="hidden md:block">
                     <ul className="flex gap-12">
                         {navItems.map((item) => (
@@ -68,7 +68,7 @@ function Navbar() {
                     </ul>
                 </nav>
 
-                {/* Search */}
+               
                 <div className="hidden md:flex border border-gray-300 rounded-xl px-2">
                     <input
                         type="text"
@@ -78,14 +78,14 @@ function Navbar() {
                     />
                 </div>
 
-                {/* User */}
+             
                 <NavLink  className="hidden md:block w-10 cursor-pointer" onClick={() => setShowLogin(true)}>
                     <img src="/usericon.jpeg" alt="user" className="w-full rounded-full" />
                 </NavLink>
 
             </div>
 
-            {/* ✅ Correct modals */}
+            
             <MovieModal
                 isOpen={showMovieModal}
                 onClose={() => setShowMovieModal(false)}

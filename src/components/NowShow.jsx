@@ -13,7 +13,7 @@ function NowShow() {
 
     const liItems = ["Filter", "Top Selling", "English", "Hindi", "Romance", "Drama", "3D"];
 
-    // ✅ Open Modal
+    
     const openModal = (movie) => {
         setSelectedMovie(movie);
         setShowModal(true);
@@ -27,7 +27,6 @@ function NowShow() {
                     Now Showing in Indore
                 </h2>
 
-                {/* FILTER TABS */}
                 <ul className="flex flex-wrap gap-5 py-5">
                     {liItems.map((item, index) => (
                         <li
@@ -40,7 +39,7 @@ function NowShow() {
                 </ul>
 
 
-                {/* MOVIE CARDS */}
+            
                 <div className="w-full flex justify-center flex-wrap gap-5 gap-y-9">
 
                     {movies.map((movie) => (
@@ -77,7 +76,7 @@ function NowShow() {
 
             </div>
 
-            {/* ✅ MOVIE MODAL */}
+       
             <ModalMovie
                 show={showModal}
                 movie={selectedMovie}
