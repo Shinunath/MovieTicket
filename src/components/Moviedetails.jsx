@@ -1,98 +1,8 @@
 import React, { useState, useEffect } from "react";
 import { useParams } from "react-router-dom";
-
-const movies = [
-    {
-        id: 1,
-
-        genre: ["Sci-Fi", "Thriller"],
-
-        lang: ["English", "Hindi"],
-        duration: "2h 28m",
-        release: "2010",
-        format: ["2D", "IMAX"],
-        title: "Inception",
-        rating: "8.8",
-        image: "https://images.unsplash.com/photo-1524985069026-dd778a71c7b4"
-        ,
-        description:
-            "A skilled thief uses dream-sharing technology to steal secrets from deep within the subconscious.",
-        cast: ["Leonardo DiCaprio", "Joseph Gordon-Levitt", "Tom Hardy"],
-        crew: ["Christopher Nolan (Director)", "Hans Zimmer (Music)"],
-        theaters: [
-            { name: "INOX Treasure Island", shows: ["9:00 AM", "1:15 PM", "6:30 PM"] },
-            { name: "PVR Phoenix Mall", shows: ["10:00 AM", "3:00 PM", "9:45 PM"] },
-        ],
-    },
-
-    {
-        id: 2,
-
-        genre: ["Sci-Fi", "Adventure"],
-
-        lang: ["English"],
-        duration: "2h 49m",
-        release: "2014",
-        format: ["2D", "IMAX 70mm"],
-        title: "Avengers: Endgame",
-        rating: "8.4",
-        image: "https://images.unsplash.com/photo-1542204165-65bf26472b9b",
-        description:
-            "A team travels through a wormhole in space in an attempt to ensure humanity's survival.",
-        cast: ["Matthew McConaughey", "Anne Hathaway", "Jessica Chastain"],
-        crew: ["Christopher Nolan (Director)", "Hans Zimmer (Music)"],
-        theaters: [
-            { name: "Carnival Cinemas", shows: ["11:00 AM", "4:30 PM", "8:15 PM"] },
-            { name: "PVR Indore", shows: ["12:30 PM", "5:00 PM", "10:00 PM"] },
-        ],
-    },
-    {
-        id: 3,
-
-        genre: ["Sci-Fi", "Adventure"],
-
-        lang: ["English"],
-        duration: "2h 49m",
-        release: "2014",
-        format: ["2D", "IMAX 70mm"],
-        title: "Interstellar",
-        rating: "8.6",
-        image: "https://images.unsplash.com/photo-1502134249126-9f3755a50d78",
-        description:
-            "A team travels through a wormhole in space in an attempt to ensure humanity's survival.",
-        cast: ["Matthew McConaughey", "Anne Hathaway", "Jessica Chastain"],
-        crew: ["Christopher Nolan (Director)", "Hans Zimmer (Music)"],
-        theaters: [
-            { name: "Carnival Cinemas", shows: ["11:00 AM", "4:30 PM", "8:15 PM"] },
-            { name: "PVR Indore", shows: ["12:30 PM", "5:00 PM", "10:00 PM"] },
-        ],
-    },
+import movies from "../data/movies.json";
 
 
-    {
-        id: 4,
-
-        genre: ["Sci-Fi", "Adventure"],
-
-        lang: ["English"],
-        duration: "2h 49m",
-        release: "2014",
-        format: ["2D", "IMAX 70mm"],
-
-        title: "Avatar",
-        rating: "7.8",
-        image: "https://images.unsplash.com/photo-1606112219348-204d7d8b94ee",
-
-        description:
-            "A team travels through a wormhole in space in an attempt to ensure humanity's survival.",
-        cast: ["Matthew McConaughey", "Anne Hathaway", "Jessica Chastain"],
-        crew: ["Christopher Nolan (Director)", "Hans Zimmer (Music)"],
-        theaters: [
-            { name: "Carnival Cinemas", shows: ["11:00 AM", "4:30 PM", "8:15 PM"] },
-            { name: "PVR Indore", shows: ["12:30 PM", "5:00 PM", "10:00 PM"] },
-        ],
-    },
-];
 
 export default function MovieDetails() {
     const { id } = useParams();
@@ -129,7 +39,7 @@ export default function MovieDetails() {
         "Mystery Movies",
         "Biography Movies",
     ];
-
+        
     const nowShowing = [
         "Tere Ishk Mein",
         "Dhurandhar",
